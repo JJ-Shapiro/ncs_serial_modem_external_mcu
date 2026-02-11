@@ -1,0 +1,2 @@
+# Load Zephyr board defconfig descriptions.
+osource "/Users/joe/Documents/KuiperZephyr/nfed/boards/circuitdojo/feather_nrf9151/Kconfig.defconfig"

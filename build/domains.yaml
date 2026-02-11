@@ -1,0 +1,7 @@
+default: sm_at_client_shell
+build_dir: /Users/joe/Documents/KuiperZephyr/build
+domains:
+  - name: sm_at_client_shell
+    build_dir: /Users/joe/Documents/KuiperZephyr/build/sm_at_client_shell
+flash_order:
+  - sm_at_client_shell

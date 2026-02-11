@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/CMakeFiles/sm_at_client_shell"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/CMakeFiles/sm_at_client_shell.rule"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/CMakeFiles/sm_at_client_shell-complete.rule"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-build.rule"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-configure.rule"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-download.rule"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-install.rule"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-mkdir.rule"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-patch.rule"
+		},
+		{
+			"file" : "/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sm_at_client_shell"
+		],
+		"name" : "sm_at_client_shell"
+	}
+}

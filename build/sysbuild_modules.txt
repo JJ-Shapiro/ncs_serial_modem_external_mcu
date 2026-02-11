@@ -1,0 +1,2 @@
+"nrf":"/Users/joe/Documents/KuiperZephyr/nrf":"/Users/joe/Documents/KuiperZephyr/nrf/sysbuild"
+"mcuboot":"/Users/joe/Documents/KuiperZephyr/bootloader/mcuboot":"/Users/joe/Documents/KuiperZephyr/bootloader/mcuboot/boot/zephyr/sysbuild"

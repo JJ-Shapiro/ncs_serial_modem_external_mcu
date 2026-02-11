@@ -1,0 +1,11 @@
+# ninja log v7
+2	16	1770757663313396981	_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-mkdir	9403a18dfb99500e
+2	16	1770757663313396981	/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-mkdir	9403a18dfb99500e
+16	30	1770757663327691622	_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-download	4e6442ccba528e4c
+16	30	1770757663327691622	/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-download	4e6442ccba528e4c
+31	45	1770757663342030221	_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-update	51d856e7b0e8430b
+31	45	1770757663342030221	/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-update	51d856e7b0e8430b
+45	59	1770757663356413070	_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-patch	45ec24682596e4c6
+45	59	1770757663356413070	/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-patch	45ec24682596e4c6
+59	73	1770757663369953840	_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-configure	548785e49f65e97d
+59	73	1770757663369953840	/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-configure	548785e49f65e97d

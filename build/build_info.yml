@@ -1,0 +1,26 @@
+cmake:
+  application:
+    source-dir: '/Users/joe/Documents/KuiperZephyr/zephyr/share/sysbuild'
+  board:
+    name: 'circuitdojo_feather_nrf9151'
+    path:
+     - '/Users/joe/Documents/KuiperZephyr/nfed/boards/circuitdojo/feather_nrf9151'
+    qualifiers: 'nrf9151'
+    revision: '3'
+  images:
+   - name: 'sm_at_client_shell'
+     source-dir: '/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/samples/sm_at_client_shell'
+     type: 'MAIN'
+  kconfig:
+    files:
+     - '/Users/joe/Documents/KuiperZephyr/build/_sysbuild/empty.conf'
+     - '/Users/joe/Documents/KuiperZephyr/build/_sysbuild/empty.conf'
+     - '/Users/joe/Documents/KuiperZephyr/build/_sysbuild/empty.conf'
+    user-files:
+     - '/Users/joe/Documents/KuiperZephyr/build/_sysbuild/empty.conf'
+  sysbuild: 'true'
+version: '0.1.0'
+west:
+  command: '/Users/joe/Library/Python/3.13/bin/west build -b circuitdojo_feather_nrf9151 ncs-serial-modem.git/samples/sm_at_client_shell --pristine'
+  topdir: '/Users/joe/Documents/KuiperZephyr'
+  version: '1.5.0'

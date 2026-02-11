@@ -1,0 +1,261 @@
+menu "ncs-serial-modem.git (/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git)"
+osource "/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/Kconfig"
+config ZEPHYR_NCS_SERIAL_MODEM_GIT_MODULE
+	bool
+	default y
+endmenu
+menu "nrf (/Users/joe/Documents/KuiperZephyr/nrf)"
+osource "$(ZEPHYR_NRF_KCONFIG)"
+config ZEPHYR_NRF_MODULE
+	bool
+	default y
+endmenu
+menu "nfed (/Users/joe/Documents/KuiperZephyr/nfed)"
+osource "/Users/joe/Documents/KuiperZephyr/nfed/Kconfig"
+config ZEPHYR_NFED_MODULE
+	bool
+	default y
+endmenu
+menu "hostap (/Users/joe/Documents/KuiperZephyr/modules/lib/hostap)"
+osource "$(ZEPHYR_HOSTAP_KCONFIG)"
+config ZEPHYR_HOSTAP_MODULE
+	bool
+	default y
+endmenu
+menu "mcuboot (/Users/joe/Documents/KuiperZephyr/bootloader/mcuboot)"
+osource "$(ZEPHYR_MCUBOOT_KCONFIG)"
+config ZEPHYR_MCUBOOT_MODULE
+	bool
+	default y
+endmenu
+menu "mbedtls (/Users/joe/Documents/KuiperZephyr/modules/crypto/mbedtls)"
+osource "$(ZEPHYR_MBEDTLS_KCONFIG)"
+config ZEPHYR_MBEDTLS_MODULE
+	bool
+	default y
+endmenu
+menu "oberon-psa-crypto (/Users/joe/Documents/KuiperZephyr/modules/crypto/oberon-psa-crypto)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/crypto/oberon-psa-crypto/Kconfig.oberon_psa_crypto"
+config ZEPHYR_OBERON_PSA_CRYPTO_MODULE
+	bool
+	default y
+endmenu
+menu "trusted-firmware-m (/Users/joe/Documents/KuiperZephyr/modules/tee/tf-m/trusted-firmware-m)"
+osource "$(ZEPHYR_TRUSTED_FIRMWARE_M_KCONFIG)"
+config ZEPHYR_TRUSTED_FIRMWARE_M_MODULE
+	bool
+	default y
+endmenu
+config ZEPHYR_PSA_ARCH_TESTS_MODULE
+	bool
+	default y
+menu "cjson (/Users/joe/Documents/KuiperZephyr/modules/lib/cjson)"
+osource "$(ZEPHYR_CJSON_KCONFIG)"
+config ZEPHYR_CJSON_MODULE
+	bool
+	default y
+endmenu
+menu "azure-sdk-for-c (/Users/joe/Documents/KuiperZephyr/modules/lib/azure-sdk-for-c)"
+osource "$(ZEPHYR_AZURE_SDK_FOR_C_KCONFIG)"
+config ZEPHYR_AZURE_SDK_FOR_C_MODULE
+	bool
+	default y
+endmenu
+menu "cirrus-logic (/Users/joe/Documents/KuiperZephyr/modules/hal/cirrus-logic)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/hal/cirrus-logic/Kconfig"
+config ZEPHYR_CIRRUS_LOGIC_MODULE
+	bool
+	default y
+endmenu
+menu "openthread (/Users/joe/Documents/KuiperZephyr/modules/lib/openthread)"
+osource "$(ZEPHYR_OPENTHREAD_KCONFIG)"
+config ZEPHYR_OPENTHREAD_MODULE
+	bool
+	default y
+endmenu
+menu "memfault-firmware-sdk (/Users/joe/Documents/KuiperZephyr/modules/lib/memfault-firmware-sdk)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/lib/memfault-firmware-sdk/ports/zephyr/Kconfig"
+config ZEPHYR_MEMFAULT_FIRMWARE_SDK_MODULE
+	bool
+	default y
+endmenu
+menu "coremark (/Users/joe/Documents/KuiperZephyr/modules/benchmark/coremark)"
+osource "$(ZEPHYR_COREMARK_KCONFIG)"
+config ZEPHYR_COREMARK_MODULE
+	bool
+	default y
+endmenu
+menu "canopennode (/Users/joe/Documents/KuiperZephyr/modules/lib/canopennode)"
+osource "$(ZEPHYR_CANOPENNODE_KCONFIG)"
+config ZEPHYR_CANOPENNODE_MODULE
+	bool
+	default y
+endmenu
+menu "chre (/Users/joe/Documents/KuiperZephyr/modules/lib/chre)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/lib/chre/platform/zephyr/Kconfig"
+config ZEPHYR_CHRE_MODULE
+	bool
+	default y
+endmenu
+menu "lz4 (/Users/joe/Documents/KuiperZephyr/modules/lib/lz4)"
+osource "$(ZEPHYR_LZ4_KCONFIG)"
+config ZEPHYR_LZ4_MODULE
+	bool
+	default y
+endmenu
+config ZEPHYR_TF_M_TESTS_MODULE
+	bool
+	default y
+menu "zscilib (/Users/joe/Documents/KuiperZephyr/modules/lib/zscilib)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/lib/zscilib/Kconfig.zscilib"
+config ZEPHYR_ZSCILIB_MODULE
+	bool
+	default y
+endmenu
+menu "cmsis (/Users/joe/Documents/KuiperZephyr/modules/hal/cmsis)"
+osource "$(ZEPHYR_CMSIS_KCONFIG)"
+config ZEPHYR_CMSIS_MODULE
+	bool
+	default y
+endmenu
+menu "cmsis-dsp (/Users/joe/Documents/KuiperZephyr/modules/lib/cmsis-dsp)"
+osource "$(ZEPHYR_CMSIS_DSP_KCONFIG)"
+config ZEPHYR_CMSIS_DSP_MODULE
+	bool
+	default y
+endmenu
+menu "cmsis-nn (/Users/joe/Documents/KuiperZephyr/modules/lib/cmsis-nn)"
+osource "$(ZEPHYR_CMSIS_NN_KCONFIG)"
+config ZEPHYR_CMSIS_NN_MODULE
+	bool
+	default y
+endmenu
+menu "cmsis_6 (/Users/joe/Documents/KuiperZephyr/modules/hal/cmsis_6)"
+osource "$(ZEPHYR_CMSIS_6_KCONFIG)"
+config ZEPHYR_CMSIS_6_MODULE
+	bool
+	default y
+endmenu
+menu "fatfs (/Users/joe/Documents/KuiperZephyr/modules/fs/fatfs)"
+osource "$(ZEPHYR_FATFS_KCONFIG)"
+config ZEPHYR_FATFS_MODULE
+	bool
+	default y
+endmenu
+menu "hal_nordic (/Users/joe/Documents/KuiperZephyr/modules/hal/nordic)"
+osource "$(ZEPHYR_HAL_NORDIC_KCONFIG)"
+config ZEPHYR_HAL_NORDIC_MODULE
+	bool
+	default y
+
+config ZEPHYR_HAL_NORDIC_MODULE_BLOBS
+	bool
+endmenu
+menu "hal_st (/Users/joe/Documents/KuiperZephyr/modules/hal/st)"
+osource "$(ZEPHYR_HAL_ST_KCONFIG)"
+config ZEPHYR_HAL_ST_MODULE
+	bool
+	default y
+endmenu
+menu "hal_tdk (/Users/joe/Documents/KuiperZephyr/modules/hal/tdk)"
+osource "$(ZEPHYR_HAL_TDK_KCONFIG)"
+config ZEPHYR_HAL_TDK_MODULE
+	bool
+	default y
+endmenu
+config ZEPHYR_HAL_WURTHELEKTRONIK_MODULE
+	bool
+	default y
+menu "liblc3 (/Users/joe/Documents/KuiperZephyr/modules/lib/liblc3)"
+osource "$(ZEPHYR_LIBLC3_KCONFIG)"
+config ZEPHYR_LIBLC3_MODULE
+	bool
+	default y
+endmenu
+config ZEPHYR_LIBMETAL_MODULE
+	bool
+	default y
+menu "littlefs (/Users/joe/Documents/KuiperZephyr/modules/fs/littlefs)"
+osource "$(ZEPHYR_LITTLEFS_KCONFIG)"
+config ZEPHYR_LITTLEFS_MODULE
+	bool
+	default y
+endmenu
+menu "loramac-node (/Users/joe/Documents/KuiperZephyr/modules/lib/loramac-node)"
+osource "$(ZEPHYR_LORAMAC_NODE_KCONFIG)"
+config ZEPHYR_LORAMAC_NODE_MODULE
+	bool
+	default y
+endmenu
+menu "lvgl (/Users/joe/Documents/KuiperZephyr/modules/lib/gui/lvgl)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/lib/gui/lvgl/zephyr/Kconfig"
+config ZEPHYR_LVGL_MODULE
+	bool
+	default y
+endmenu
+config ZEPHYR_MIPI_SYS_T_MODULE
+	bool
+	default y
+menu "nanopb (/Users/joe/Documents/KuiperZephyr/modules/lib/nanopb)"
+osource "$(ZEPHYR_NANOPB_KCONFIG)"
+config ZEPHYR_NANOPB_MODULE
+	bool
+	default y
+endmenu
+menu "nrf_wifi (/Users/joe/Documents/KuiperZephyr/modules/lib/nrf_wifi)"
+osource "$(ZEPHYR_NRF_WIFI_KCONFIG)"
+config ZEPHYR_NRF_WIFI_MODULE
+	bool
+	default y
+
+config ZEPHYR_NRF_WIFI_MODULE_BLOBS
+	bool
+endmenu
+config ZEPHYR_OPEN_AMP_MODULE
+	bool
+	default y
+menu "percepio (/Users/joe/Documents/KuiperZephyr/modules/debug/percepio)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/debug/percepio/zephyr/Kconfig"
+config ZEPHYR_PERCEPIO_MODULE
+	bool
+	default y
+endmenu
+menu "picolibc (/Users/joe/Documents/KuiperZephyr/modules/lib/picolibc)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/lib/picolibc/zephyr/Kconfig"
+config ZEPHYR_PICOLIBC_MODULE
+	bool
+	default y
+endmenu
+menu "segger (/Users/joe/Documents/KuiperZephyr/modules/debug/segger)"
+osource "$(ZEPHYR_SEGGER_KCONFIG)"
+config ZEPHYR_SEGGER_MODULE
+	bool
+	default y
+endmenu
+menu "uoscore-uedhoc (/Users/joe/Documents/KuiperZephyr/modules/lib/uoscore-uedhoc)"
+osource "$(ZEPHYR_UOSCORE_UEDHOC_KCONFIG)"
+config ZEPHYR_UOSCORE_UEDHOC_MODULE
+	bool
+	default y
+endmenu
+menu "zcbor (/Users/joe/Documents/KuiperZephyr/modules/lib/zcbor)"
+osource "$(ZEPHYR_ZCBOR_KCONFIG)"
+config ZEPHYR_ZCBOR_MODULE
+	bool
+	default y
+endmenu
+menu "nrfxlib (/Users/joe/Documents/KuiperZephyr/nrfxlib)"
+osource "/Users/joe/Documents/KuiperZephyr/nrfxlib/Kconfig.nrfxlib"
+config ZEPHYR_NRFXLIB_MODULE
+	bool
+	default y
+endmenu
+config ZEPHYR_NRF_HW_MODELS_MODULE
+	bool
+	default y
+menu "connectedhomeip (/Users/joe/Documents/KuiperZephyr/modules/lib/matter)"
+osource "/Users/joe/Documents/KuiperZephyr/modules/lib/matter/config/nrfconnect/chip-module/Kconfig"
+config ZEPHYR_CONNECTEDHOMEIP_MODULE
+	bool
+	default y
+endmenu

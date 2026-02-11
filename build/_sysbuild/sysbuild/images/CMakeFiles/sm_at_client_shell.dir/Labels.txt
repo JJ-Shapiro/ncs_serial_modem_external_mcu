@@ -1,0 +1,13 @@
+# Target labels
+ sm_at_client_shell
+# Source files and their labels
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/CMakeFiles/sm_at_client_shell
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/CMakeFiles/sm_at_client_shell.rule
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/CMakeFiles/sm_at_client_shell-complete.rule
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-build.rule
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-configure.rule
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-download.rule
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-install.rule
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-mkdir.rule
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-patch.rule
+/Users/joe/Documents/KuiperZephyr/build/_sysbuild/sysbuild/images/sm_at_client_shell-prefix/src/sm_at_client_shell-stamp/sm_at_client_shell-update.rule

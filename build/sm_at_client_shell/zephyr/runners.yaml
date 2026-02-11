@@ -1,0 +1,38 @@
+# Available runners configured by board.cmake.
+runners:
+- pyocd
+- nrfjprog
+- jlink
+- probe-rs
+
+# Default flash runner if --runner is not given.
+flash-runner: pyocd
+
+# Default debug runner if --runner is not given.
+debug-runner: pyocd
+
+# Common runner configuration values.
+config:
+  board_dir: /Users/joe/Documents/KuiperZephyr/nfed/boards/circuitdojo/feather_nrf9151
+  # Build outputs:
+  elf_file: zephyr.elf
+  hex_file: /Users/joe/Documents/KuiperZephyr/build/merged.hex
+  bin_file: zephyr.bin
+  # Host tools:
+  gdb: /Users/joe/.zephyrtools/toolchain/zephyr-sdk-0.16.4/arm-zephyr-eabi/bin/arm-zephyr-eabi-gdb
+
+# Runner specific arguments
+args:
+  pyocd:
+    - --dt-flash=y
+    - --target=nRF9160_xxAA
+    - --frequency=4000000
+  nrfjprog:
+    []
+
+  jlink:
+    - --dt-flash=y
+    - --device=nRF9160_xxAA
+    - --speed=4000
+  probe-rs:
+    - --chip=nRF9151_xxAA

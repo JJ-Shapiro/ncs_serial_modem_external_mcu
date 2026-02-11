@@ -1,0 +1,4 @@
+# Load Zephyr board Kconfig descriptions.
+osource "/Users/joe/Documents/KuiperZephyr/nfed/boards/circuitdojo/feather_nrf9151/Kconfig"
+config BOARD_REVISION_3
+	def_bool y

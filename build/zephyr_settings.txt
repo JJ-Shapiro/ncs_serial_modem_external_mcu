@@ -1,0 +1,15 @@
+# WARNING. THIS FILE IS AUTO-GENERATED. DO NOT MODIFY!
+#
+# This file contains build system settings derived from your modules.
+#
+# Modules may be set via ZEPHYR_MODULES, ZEPHYR_EXTRA_MODULES,
+# and/or the west manifest file.
+#
+# See the Modules guide for more information.
+"DTS_ROOT":"/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git"
+"BOARD_ROOT":"/Users/joe/Documents/KuiperZephyr/nrf"
+"DTS_ROOT":"/Users/joe/Documents/KuiperZephyr/nrf"
+"SNIPPET_ROOT":"/Users/joe/Documents/KuiperZephyr/nrf"
+"SOC_ROOT":"/Users/joe/Documents/KuiperZephyr/nrf"
+"MODULE_EXT_ROOT":"/Users/joe/Documents/KuiperZephyr/nrf"
+"BOARD_ROOT":"/Users/joe/Documents/KuiperZephyr/nfed"

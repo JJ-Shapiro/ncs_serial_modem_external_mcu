@@ -1,0 +1,56 @@
+cmake:
+  application:
+    configuration-dir: '/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/samples/sm_at_client_shell'
+    source-dir: '/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/samples/sm_at_client_shell'
+  board:
+    name: 'circuitdojo_feather_nrf9151'
+    path:
+     - '/Users/joe/Documents/KuiperZephyr/nfed/boards/circuitdojo/feather_nrf9151'
+    qualifiers: 'nrf9151'
+    revision: '3'
+  devicetree:
+    bindings-dirs:
+     - '/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/dts/bindings'
+     - '/Users/joe/Documents/KuiperZephyr/nrf/dts/bindings'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/bindings'
+    files:
+     - '/Users/joe/Documents/KuiperZephyr/nfed/boards/circuitdojo/feather_nrf9151/circuitdojo_feather_nrf9151.dts'
+    include-dirs:
+     - '/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/include'
+     - '/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/dts'
+     - '/Users/joe/Documents/KuiperZephyr/nrf/include'
+     - '/Users/joe/Documents/KuiperZephyr/nrf/dts/common'
+     - '/Users/joe/Documents/KuiperZephyr/nrf/dts/riscv'
+     - '/Users/joe/Documents/KuiperZephyr/nrf/dts/arm'
+     - '/Users/joe/Documents/KuiperZephyr/nrf/dts'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/include'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/include/zephyr'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/common'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/vendor'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/rx'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/x86'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/xtensa'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/sparc'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/riscv'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/posix'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/arm64'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/arm'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts/arc'
+     - '/Users/joe/Documents/KuiperZephyr/zephyr/dts'
+  kconfig:
+    files:
+     - '/Users/joe/Documents/KuiperZephyr/nfed/boards/circuitdojo/feather_nrf9151/circuitdojo_feather_nrf9151_defconfig'
+     - '/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/samples/sm_at_client_shell/prj.conf'
+     - '/Users/joe/Documents/KuiperZephyr/build/sm_at_client_shell/zephyr/.config.sysbuild'
+    user-files:
+     - '/Users/joe/Documents/KuiperZephyr/ncs-serial-modem.git/samples/sm_at_client_shell/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/Users/joe/.zephyrtools/toolchain/zephyr-sdk-0.16.4'
+  vendor-specific:
+    nordic:
+      svdfile: '/Users/joe/Documents/KuiperZephyr/modules/hal/nordic/nrfx/bsp/stable/mdk/nrf9120.svd'
+  zephyr:
+    version: '4.2.99'
+    zephyr-base: '/Users/joe/Documents/KuiperZephyr/zephyr'
+version: '0.1.0'
